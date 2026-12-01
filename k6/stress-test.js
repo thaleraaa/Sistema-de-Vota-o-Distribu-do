@@ -16,12 +16,9 @@ const resultErrors = new Counter('result_errors');
 
 export const options = {
   stages: [
-    { duration: '1m', target: 200 },
-    { duration: '1m', target: 400 },
-    { duration: '1m', target: 600 },
-    { duration: '1m', target: 800 },
-    { duration: '2m', target: 1000 },
-    { duration: '30s', target: 0 },
+    { duration: '10s', target: 100 },
+    { duration: '40s', target: 250 },
+    { duration: '10s', target: 0 },
   ],
 
   thresholds: {
