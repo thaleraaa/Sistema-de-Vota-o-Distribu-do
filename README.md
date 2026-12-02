@@ -15,11 +15,10 @@ Clientes → k6 → Nginx (porta 80) → API 1 / API 2 / API 3 → PostgreSQL
 ## Rodando o projeto
 
 ```bash
-npm install
-npx prisma generate
-npx prisma migrate deploy
 docker compose up -d --build --scale api=3
 ```
+
+As migrações são aplicadas automaticamente pela API quando ela inicia, após o PostgreSQL ficar saudável.
 
 Acesse em `http://localhost`.
 
